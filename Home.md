@@ -29,14 +29,7 @@ Use the template and writing package attached to write your SOP:
  
  ## SOP Submission
 SOP submission or if you have any problem please contact:
-
-* **Editor in Chief of SOP:** Archie Shou
-
-* **Email:** archie.shou@stemfellowship.org
-
-* **Editor in Chief of SOP:** Jeffrey MingHan Li
-
-* **Email:** jeffrey.li@stemfellowship.org
+CaYPT Committee cayptsop@gmail.com
 
 
  
