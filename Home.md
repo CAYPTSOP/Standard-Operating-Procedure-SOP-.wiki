@@ -8,11 +8,11 @@
   3. Professional physics knowledge in related SOP topic
 
 ## Motivation and Vision
-  The CaYPT Committee hopes to encourage more young scientists to expand their understanding of experimental techniques by studying SOP. We offer a free online archive of experimental techniques to aid the education of young scientists worldwide. Yet, we also aim to attract more  aspiring individualsis to contribute to th worldwide education of students by replenishing this SOP collection.
+  The CaYPT Committee hopes to encourage more young scientists to expand their understanding of experimental techniques by studying SOP. We offer a free online archive of experimental techniques to aid the education of young scientists worldwide. Yet, we also aim to attract more  aspiring individuals is to contribute to the worldwide education of students by replenishing this SOP collection.
 
 ## How to use this SOP collection?
   When you are looking for information of routine activity
-  1. Click on the subject that you are looking for. (Technology and Electronics, Thermodynamics, Fluid etc.)
+  1. Click on the subject that you are looking for.
   2. Look for the file title that matches your demand.
   
 ## How to Write SOPs?
